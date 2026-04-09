@@ -1,0 +1,40 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# ── Database (local dev only — never commit real data) ────────────────────────
+data/*.db
+data/*.sqlite
+
+# ── Streamlit secrets ─────────────────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── Auth config (contains hashed passwords) ───────────────────────────────────
+app/config.yaml
+
+# ── OS / Editor ───────────────────────────────────────────────────────────────
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+
+# ── Testing & Coverage ────────────────────────────────────────────────────────
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# ── Distribution / Build ──────────────────────────────────────────────────────
+*.egg-info/
+dist/
+build/
